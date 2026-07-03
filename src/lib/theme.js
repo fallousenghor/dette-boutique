@@ -1,0 +1,16 @@
+export const COLOR = {
+  slate: "#3D5A66",
+  slateDeep: "#233B44",
+  slateSoft: "#E7EEEF",
+  paper: "#FAF6EC",
+  paperLine: "#E3DCC8",
+  card: "#FFFFFF",
+  ink: "#233232",
+  inkSoft: "#6B7C7C",
+  green: "#2F7D52",
+  greenSoft: "#E4F1E8",
+  red: "#B8473F",
+  redSoft: "#F6E4E2",
+  amber: "#C4841F",
+  amberSoft: "#F5EBD8",
+};
